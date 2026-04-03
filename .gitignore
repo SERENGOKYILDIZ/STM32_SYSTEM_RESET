@@ -1,0 +1,47 @@
+# Build directories
+build/
+Debug/
+Release/
+cmake_build/
+
+# Object files
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.a
+*.lib
+
+# Dependency files
+*.d
+*.dep
+*.dSYM/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# CMake
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# STM32CubeMX generated files
+*.ioc~
+mx.scratch
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Keep settings folder
+!.settings
